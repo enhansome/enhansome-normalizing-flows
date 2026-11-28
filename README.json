@@ -19,7 +19,7 @@
             "open_issues": 104,
             "owner": "zalandoresearch",
             "repo": "pytorch-ts",
-            "stars": 1372,
+            "stars": 1373,
             "topics": [
               "deepar",
               "lstnet",
@@ -610,7 +610,7 @@
                 "open_issues": 18,
                 "owner": "bayesiains",
                 "repo": "nflows",
-                "stars": 1020,
+                "stars": 1019,
                 "topics": [
                   "density-estimation",
                   "generative-model",
@@ -636,7 +636,7 @@
                 "open_issues": 16,
                 "owner": "VincentStimper",
                 "repo": "normalizing-flows",
-                "stars": 963,
+                "stars": 962,
                 "topics": [
                   "density-estimation",
                   "glow",
@@ -1359,7 +1359,7 @@
                 "open_issues": 699,
                 "owner": "Theano",
                 "repo": "Theano",
-                "stars": 10016,
+                "stars": 10015,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:06:53.776Z"
@@ -1395,7 +1395,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:39:00.475Z",
+    "last_updated": "2026-11-28T22:55:08.973Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome resources on normalizing flows.",
@@ -1407,7 +1407,7 @@
       "open_issues": 0,
       "owner": "janosh",
       "repo": "awesome-normalizing-flows",
-      "stars": 1645,
+      "stars": 1646,
       "topics": [
         "autoregressive",
         "awesome-list",
