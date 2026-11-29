@@ -743,7 +743,7 @@
                 "open_issues": 742,
                 "owner": "tensorflow",
                 "repo": "probability",
-                "stars": 4446,
+                "stars": 4448,
                 "topics": [
                   "bayesian-methods",
                   "data-science",
@@ -985,7 +985,7 @@
                 "open_issues": 327,
                 "owner": "pyro-ppl",
                 "repo": "pyro",
-                "stars": 9082,
+                "stars": 9083,
                 "topics": [
                   "bayesian",
                   "bayesian-inference",
@@ -1359,7 +1359,7 @@
                 "open_issues": 699,
                 "owner": "Theano",
                 "repo": "Theano",
-                "stars": 10015,
+                "stars": 10016,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:06:53.776Z"
@@ -1395,7 +1395,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:55:08.973Z",
+    "last_updated": "2026-11-29T23:17:34.373Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome resources on normalizing flows.",
