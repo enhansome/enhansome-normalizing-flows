@@ -865,8 +865,8 @@
                 "id": 735423333,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-10T20:36:42Z",
-                "open_issues": 9,
+                "last_commit": "2026-12-01T01:26:28Z",
+                "open_issues": 10,
                 "owner": "kokabsc",
                 "repo": "gwkokab",
                 "stars": 29,
@@ -1359,7 +1359,7 @@
                 "open_issues": 699,
                 "owner": "Theano",
                 "repo": "Theano",
-                "stars": 10016,
+                "stars": 10017,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:06:53.776Z"
@@ -1395,7 +1395,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:17:34.373Z",
+    "last_updated": "2026-12-01T07:51:58.501Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome resources on normalizing flows.",
