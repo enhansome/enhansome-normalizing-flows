@@ -121,7 +121,7 @@
             "open_issues": 2,
             "owner": "johannbrehmer",
             "repo": "manifold-flow",
-            "stars": 238,
+            "stars": 237,
             "topics": [
               "density-estimation",
               "manifold-learning",
@@ -173,7 +173,7 @@
             "open_issues": 1,
             "owner": "AWehenkel",
             "repo": "UMNN",
-            "stars": 129,
+            "stars": 128,
             "topics": [
               "monotonic",
               "neural-network",
@@ -776,7 +776,7 @@
                 "id": 353770320,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-16T17:56:42Z",
+                "last_commit": "2026-12-01T12:50:01Z",
                 "open_issues": 106,
                 "owner": "google-deepmind",
                 "repo": "distrax",
@@ -865,8 +865,8 @@
                 "id": 735423333,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T01:26:28Z",
-                "open_issues": 10,
+                "last_commit": "2026-12-01T08:45:00Z",
+                "open_issues": 9,
                 "owner": "kokabsc",
                 "repo": "gwkokab",
                 "stars": 29,
@@ -938,7 +938,7 @@
                 "id": 426661999,
                 "language": "Julia",
                 "license": "MIT",
-                "last_commit": "2026-11-24T19:52:58Z",
+                "last_commit": "2026-12-02T06:18:55Z",
                 "open_issues": 2,
                 "owner": "impICNF",
                 "repo": "ContinuousNormalizingFlows.jl",
@@ -1016,7 +1016,7 @@
                 "open_issues": 0,
                 "owner": "MaximeVandegar",
                 "repo": "Papers-in-100-Lines-of-Code",
-                "stars": 2918,
+                "stars": 2919,
                 "topics": [
                   "3d",
                   "aes",
@@ -1067,6 +1067,38 @@
                 ]
               },
               "first_seen": "2026-08-29T01:06:53.776Z"
+            },
+            {
+              "node_type": "item",
+              "title": "2020-07-03 - Density Estimation with Neural ODEs and Density Estimation with FFJORDs",
+              "description": "by torchdyn Example of how to use FFJORD as a continuous normalizing flow (CNF). Based on the PyTorch suite which offers continuous neural architectures.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A PyTorch library entirely dedicated to neural differential equations, implicit models and related numerical methods",
+                "homepage": "https://torchdyn.org",
+                "id": 259171328,
+                "language": "Jupyter Notebook",
+                "license": "Apache-2.0",
+                "last_commit": "2024-05-02T02:44:43Z",
+                "open_issues": 42,
+                "owner": "DiffEqML",
+                "repo": "torchdyn",
+                "stars": 1586,
+                "topics": [
+                  "control-theory",
+                  "deep-equilibrium-models",
+                  "deep-learning",
+                  "dynamical-systems",
+                  "implicit-models",
+                  "neural-differential-equations",
+                  "neural-network",
+                  "neural-ode",
+                  "numerical-methods",
+                  "pytorch"
+                ]
+              },
+              "first_seen": "2026-12-02T14:34:53.942Z"
             },
             {
               "node_type": "item",
@@ -1179,7 +1211,7 @@
                 "open_issues": 1,
                 "owner": "AWehenkel",
                 "repo": "UMNN",
-                "stars": 129,
+                "stars": 128,
                 "topics": [
                   "monotonic",
                   "neural-network",
@@ -1359,7 +1391,7 @@
                 "open_issues": 699,
                 "owner": "Theano",
                 "repo": "Theano",
-                "stars": 10017,
+                "stars": 10018,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:06:53.776Z"
@@ -1395,7 +1427,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:51:58.501Z",
+    "last_updated": "2026-12-02T14:34:53.942Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome resources on normalizing flows.",
@@ -1403,7 +1435,7 @@
       "id": 227366838,
       "language": "Python",
       "license": "MIT",
-      "last_commit": "2026-07-31T13:27:19Z",
+      "last_commit": "2026-12-02T05:50:10Z",
       "open_issues": 0,
       "owner": "janosh",
       "repo": "awesome-normalizing-flows",
@@ -1420,7 +1452,7 @@
         "variational-inference"
       ]
     },
-    "original_repository_sha": "7ccf40b8bbd837ee3ce101af21ed1784d9aaa32a",
+    "original_repository_sha": "4b0b73c5cd1f783071e426b16b294000b693a15b",
     "enhanced_repository": "enhansome/enhansome-normalizing-flows",
     "enhanced_repository_description": null,
     "title": "Awesome normalizing flows with stars"
